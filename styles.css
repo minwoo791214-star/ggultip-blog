@@ -822,7 +822,7 @@ a:focus-visible {
 
 /* ---------- 푸터 ---------- */
 .site-footer {
-  margin: 6px 0 36px;
+  margin: 6px auto 36px;
   padding: 0 4px;
   font-size: 0.8rem;
   color: var(--muted);
