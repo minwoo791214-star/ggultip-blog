@@ -1363,3 +1363,24 @@ a:focus-visible {
     display: none;
   }
 }
+
+@media (max-width: 350px) {
+  .brand {
+    gap: 7px;
+  }
+
+  .brand-mark {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+  }
+
+  .brand-text strong {
+    font-size: 0.95rem;
+  }
+
+  .header-nav .header-link {
+    padding: 5px 7px;
+    font-size: 0.74rem;
+  }
+}
